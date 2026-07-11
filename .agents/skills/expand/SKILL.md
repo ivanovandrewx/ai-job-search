@@ -108,11 +108,11 @@ Combine both approaches into a single competency list for each item.
 
 After enriching all items, build a deduplicated competency map. Group findings into these categories:
 
-**Technical Skills — Primary** (core languages, frameworks, methods you use regularly)  
-**Technical Skills — Secondary** (tools you have used but are not primary)  
-**Domain Knowledge** (subject matter expertise: geophysics, ML, NLP, etc.)  
-**Methods and Practices** (agile, version control, reproducibility, testing, etc.)  
-**Soft / Behavioral** (leadership, communication, collaboration signals from references and project descriptions)  
+**Technical Skills — Primary** (core languages, frameworks, methods you use regularly)
+**Technical Skills — Secondary** (tools you have used but are not primary)
+**Domain Knowledge** (subject matter expertise: geophysics, ML, NLP, etc.)
+**Methods and Practices** (agile, version control, reproducibility, testing, etc.)
+**Soft / Behavioral** (leadership, communication, collaboration signals from references and project descriptions)
 
 For each competency, record:
 - The competency name
