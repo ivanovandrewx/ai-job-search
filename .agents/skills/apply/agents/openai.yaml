@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apply"
+  short_description: "Run the apply job-search workflow"
+  default_prompt: "Use $apply to run this job-search workflow."

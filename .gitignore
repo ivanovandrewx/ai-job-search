@@ -39,6 +39,9 @@ Thumbs.db
 .vscode/
 .idea/
 
+# Local agent learning logs
+.learnings/
+
 # Memory files (Claude Code user-specific)
 .claude/projects/
 

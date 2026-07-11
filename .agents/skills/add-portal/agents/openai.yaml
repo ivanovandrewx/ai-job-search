@@ -1,0 +1,4 @@
+interface:
+  display_name: "Add Portal"
+  short_description: "Run the add-portal job-search workflow"
+  default_prompt: "Use $add-portal to run this job-search workflow."

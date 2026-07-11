@@ -1,0 +1,4 @@
+interface:
+  display_name: "Upskill"
+  short_description: "Turn recurring job gaps into a learning plan"
+  default_prompt: "Use $upskill to identify my most important skill gaps."

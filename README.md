@@ -4,6 +4,11 @@
 
 # AI Job Search
 
+> **This fork is configured for Codex.** Open the repository in Codex and follow
+> [CODEX_SETUP.md](CODEX_SETUP.md). Codex uses `AGENTS.md` and the workflows in
+> `.agents/skills/`; Claude Code is not required. The upstream `.claude/` files
+> are retained unchanged so this fork can continue pulling upstream updates.
+
 [![CI](https://github.com/MadsLorentzen/ai-job-search/actions/workflows/ci.yml/badge.svg)](https://github.com/MadsLorentzen/ai-job-search/actions/workflows/ci.yml)
 
 An AI-powered job application framework built on [Claude Code](https://claude.com/claude-code). Fork it, fill in your profile, and let Claude evaluate job postings, tailor your CV, write cover letters, and prepare you for interviews.

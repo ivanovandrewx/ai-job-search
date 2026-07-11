@@ -1,0 +1,4 @@
+interface:
+  display_name: "Outcome"
+  short_description: "Run the outcome job-search workflow"
+  default_prompt: "Use $outcome to run this job-search workflow."

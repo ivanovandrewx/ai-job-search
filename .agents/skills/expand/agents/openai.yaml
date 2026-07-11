@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expand"
+  short_description: "Run the expand job-search workflow"
+  default_prompt: "Use $expand to run this job-search workflow."

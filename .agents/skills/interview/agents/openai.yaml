@@ -1,0 +1,4 @@
+interface:
+  display_name: "Interview"
+  short_description: "Run the interview job-search workflow"
+  default_prompt: "Use $interview to run this job-search workflow."

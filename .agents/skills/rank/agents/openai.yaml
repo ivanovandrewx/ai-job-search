@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rank"
+  short_description: "Run the rank job-search workflow"
+  default_prompt: "Use $rank to run this job-search workflow."

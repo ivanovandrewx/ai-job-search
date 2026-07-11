@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reset"
+  short_description: "Run the reset job-search workflow"
+  default_prompt: "Use $reset to run this job-search workflow."

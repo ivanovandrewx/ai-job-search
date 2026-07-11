@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scrape Jobs"
+  short_description: "Find and deduplicate matching job postings"
+  default_prompt: "Use $scrape to find new matching jobs."

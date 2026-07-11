@@ -1,0 +1,4 @@
+interface:
+  display_name: "Setup"
+  short_description: "Run the setup job-search workflow"
+  default_prompt: "Use $setup to run this job-search workflow."

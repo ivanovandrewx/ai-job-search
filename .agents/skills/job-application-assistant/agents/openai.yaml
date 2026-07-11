@@ -1,0 +1,4 @@
+interface:
+  display_name: "Job Application Assistant"
+  short_description: "Tailor and review job application materials"
+  default_prompt: "Use $job-application-assistant to evaluate this job posting."
